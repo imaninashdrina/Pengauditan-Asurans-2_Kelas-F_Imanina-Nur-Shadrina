@@ -1,5 +1,5 @@
 # Pengauditan-Asurans-2_Kelas-F_Imanina-Nur-Shadrina
-##Pertemuan 5: PT. ABC IsoFactory
+## Pertemuan 5: PT. ABC IsoFactory
 
 Virtual Isometric Builder & Audit Sim
 
